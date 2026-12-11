@@ -13,9 +13,9 @@ dependencies:
   version: 1.2.6
 - name: execserver
   repository: https://programmfabrik.github.io/fylr-helm
-  version: 0.1.113
+  version: 0.1.114
 - name: postgresql
   repository: https://charts.bitnami.com/bitnami
   version: 12.1.0
-digest: sha256:975759471e039ee810234c6f87b3c2a8b60d32b4a577d9f385e0fb090baef980
-generated: "2026-11-17T18:44:45.203755554+01:00"
+digest: sha256:b8c486fa158e0e469627ff04afe0d64ee6aedac90b63e8dd276ab068bac87f3f
+generated: "2026-12-11T17:13:47.943814736+01:00"
